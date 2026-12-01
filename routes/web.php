@@ -37,4 +37,8 @@ Route::middleware(['auth', 'rol:Administrador'])
         Route::get('/', [DashboardController::class, 'index'])->name('dashboard');
         Route::resource('usuarios', UsuarioController::class)->except('show');
         Route::resource('productos', ProductoController::class)->except('show');
+        Route::patch('productos/{id}/visibilidad', [ProductoController::class, 'cambiarVisibilidad'])
+            ->name('productos.visibilidad');
     });
+
+

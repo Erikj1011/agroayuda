@@ -43,3 +43,263 @@
 .errores { color: #b42318; font-size: 0.85rem; margin-bottom: 12px; }
 
 @media (max-width: 700px) { .form-admin { grid-template-columns: 1fr; } }
+
+/* =========================================
+   ADMINISTRACIÓN DE PRODUCTOS - AGRO AYUDA
+========================================= */
+
+.productos-admin {
+    width: 100%;
+    color: #263c32;
+}
+
+/* Encabezado */
+
+.productos-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.productos-encabezado h2 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #244b38;
+}
+
+.productos-encabezado p {
+    color: #819188;
+    font-size: 14px;
+}
+
+/* Mensaje de confirmación */
+
+.alerta-exito {
+    background: #e3f5e9;
+    color: #247444;
+    border: 1px solid #c4e9d0;
+    padding: 13px 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Buscador y filtros */
+
+.productos-filtros {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.productos-filtros input,
+.productos-filtros select {
+    height: 43px;
+    padding: 0 14px;
+    border: 1px solid #dce7df;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #43564b;
+    font-size: 14px;
+    outline: none;
+}
+
+.productos-filtros input {
+    width: 280px;
+}
+
+.productos-filtros input:focus,
+.productos-filtros select:focus {
+    border-color: #319767;
+    box-shadow: 0 0 0 3px rgba(49, 151, 103, 0.10);
+}
+
+.productos-filtros button {
+    height: 43px;
+    padding: 0 22px;
+    border: none;
+    border-radius: 9px;
+    background: #218653;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.productos-filtros button:hover {
+    background: #176b41;
+}
+
+.productos-filtros a {
+    color: #628273;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.productos-filtros a:hover {
+    color: #218653;
+}
+
+/* Contenedor de tabla */
+
+.tabla-productos-contenedor {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 13px;
+    border: 1px solid #e7eee9;
+}
+
+/* Tabla */
+
+.tabla-productos {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+.tabla-productos thead {
+    background: #f5f9f6;
+}
+
+.tabla-productos th {
+    padding: 17px 16px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    color: #71847a;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.tabla-productos td {
+    padding: 19px 16px;
+    border-top: 1px solid #edf2ee;
+    font-size: 13px;
+    color: #687c70;
+    vertical-align: middle;
+}
+
+.tabla-productos tbody tr {
+    transition: background 0.2s;
+}
+
+.tabla-productos tbody tr:hover {
+    background: #f7fbf8;
+}
+
+.tabla-productos td strong {
+    display: block;
+    color: #294b39;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.tabla-productos td small {
+    display: block;
+    color: #94a39a;
+    font-size: 12px;
+}
+
+/* Estados */
+
+.estado-producto {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.estado-activo {
+    background: #e2f5e9;
+    color: #21834c;
+}
+
+.estado-agotado {
+    background: #fff2d9;
+    color: #a66a13;
+}
+
+.estado-inactivo {
+    background: #fde8e7;
+    color: #bd4842;
+}
+
+/* Botones de acciones */
+
+.btn-ocultar,
+.btn-restaurar {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-ocultar {
+    background: #fff0ed;
+    color: #c65b4e;
+}
+
+.btn-ocultar:hover {
+    background: #fbdad5;
+}
+
+.btn-restaurar {
+    background: #e3f5e9;
+    color: #21834c;
+}
+
+.btn-restaurar:hover {
+    background: #ccebd7;
+}
+
+/* Tabla vacía */
+
+.productos-vacios {
+    text-align: center;
+    padding: 40px !important;
+    color: #94a39a !important;
+}
+
+/* Paginación */
+
+.productos-paginacion {
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+}
+
+/* Adaptación a móviles */
+
+@media (max-width: 768px) {
+    .productos-encabezado {
+        align-items: flex-start;
+    }
+
+    .productos-filtros {
+        align-items: stretch;
+    }
+
+    .productos-filtros input,
+    .productos-filtros select {
+        width: 100%;
+    }
+
+    .productos-filtros button {
+        flex: 1;
+    }
+
+    .tabla-productos th,
+    .tabla-productos td {
+        padding: 14px 12px;
+    }
+}
