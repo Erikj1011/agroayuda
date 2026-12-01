@@ -7,16 +7,11 @@
 <section class="card">
 
     <div class="barra">
-        <form action="{{ route('admin.usuarios.index') }}" method="GET">
-            <input type="text" name="q" value="{{ $buscar }}" placeholder="Buscar por nombre, correo o documento">
-            <button class="btn" type="submit">Buscar</button>
-        </form>
-
         <a href="{{ route('admin.usuarios.create') }}" class="btn">+ Nuevo usuario</a>
     </div>
 
     <div class="tabla-wrap">
-        <table class="tabla">
+        <table id="t-all" class="tabla data-table display nowrap" width="100%">
             <thead>
                 <tr>
                     <th>ID</th>
@@ -29,7 +24,7 @@
                 </tr>
             </thead>
             <tbody>
-                @forelse ($usuarios as $u)
+                @foreach ($usuarios as $u)
                     <tr>
                         <td>{{ $u->id_usuario }}</td>
                         <td>{{ $u->nombre }} {{ $u->apellido }}</td>
@@ -48,14 +43,31 @@
                             </form>
                         </td>
                     </tr>
-                @empty
-                    <tr>
-                        <td colspan="7">No hay usuarios para mostrar.</td>
-                    </tr>
-                @endforelse
+                @endforeach
             </tbody>
         </table>
     </div>
 
 </section>
 @endsection
+
+@push('scripts')
+<script>
+$(document).ready(function () {
+    $('.data-table').DataTable({
+        dom: 'Bfrtip',
+        language: { url: 'https://cdn.datatables.net/plug-ins/1.11.3/i18n/es_es.json' },
+        pageLength: 50,
+        scrollX: true,
+        columnDefs: [{ orderable: false, targets: -1 }],
+        buttons: [
+            'copy',
+            'csv',
+            { extend: 'excel', exportOptions: { columns: ':not(:last-child)' } },
+            { extend: 'pdf',   exportOptions: { columns: ':not(:last-child)' } },
+            { extend: 'print', exportOptions: { columns: ':not(:last-child)' } }
+        ]
+    });
+});
+</script>
+@endpush
