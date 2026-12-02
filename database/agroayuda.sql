@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 29-11-2026 a las 06:58:06
+-- Tiempo de generación: 02-12-2026 a las 14:45:22
 -- Versión del servidor: 10.4.32-MariaDB
 -- Versión de PHP: 8.2.12
 
@@ -38,8 +38,8 @@ CREATE TABLE `cache` (
 --
 
 INSERT INTO `cache` (`key`, `value`, `expiration`) VALUES
-('laravel_cache_5c785c036466adea360111aa28563bfd556b5fba', 'i:1;', 1795930148),
-('laravel_cache_5c785c036466adea360111aa28563bfd556b5fba:timer', 'i:1795930148;', 1795930148);
+('laravel_cache_5c785c036466adea360111aa28563bfd556b5fba', 'i:1;', 1796219130),
+('laravel_cache_5c785c036466adea360111aa28563bfd556b5fba:timer', 'i:1796219130;', 1796219130);
 
 -- --------------------------------------------------------
 
@@ -649,9 +649,7 @@ CREATE TABLE `sessions` (
 --
 
 INSERT INTO `sessions` (`id`, `user_id`, `ip_address`, `user_agent`, `payload`, `last_activity`) VALUES
-('5RZfE159SG2kJ3SveRfRiMLglpQzPxJxS75xS2gc', 2, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.148.0 Chrome/150.0.7871.250 Electron/43.8.10 Safari/537.36', 'YTo1OntzOjY6Il90b2tlbiI7czo0MDoid1l0dnJTdTNndGVZS2pkZXV3aFh5bHRMNWlxVmxPTDluVEpZMEtKSCI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6Mjc6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC9sb2dpbiI7czo1OiJyb3V0ZSI7czo1OiJsb2dpbiI7fXM6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6NTA6ImxvZ2luX3dlYl81OWJhMzZhZGRjMmIyZjk0MDE1ODBmMDE0YzdmNThlYTRlMzA5ODlkIjtpOjI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImMwMTQ0MDkyNzcyMjdjYWM3NWZkNDUxZjk4NmJjYTlkOTVmMmM3ZjAwZGJjNmI5OTE2YzM4MDhiZjAyOWVlMzciO30=', 1795922311),
-('8AWngkZMuVnNwAnpywnQoP3IhvCDV7oE75xbJg6Z', 2, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36', 'YTo1OntzOjY6Il90b2tlbiI7czo0MDoicU9jM2tCWE5UTzZhUVBFMnY4SjhUUFY5SGpYa3BQVHNXSHJwZUZ0eiI7czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6Mjc6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC9sb2dpbiI7czo1OiJyb3V0ZSI7czo1OiJsb2dpbiI7fXM6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6NTA6ImxvZ2luX3dlYl81OWJhMzZhZGRjMmIyZjk0MDE1ODBmMDE0YzdmNThlYTRlMzA5ODlkIjtpOjI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImMwMTQ0MDkyNzcyMjdjYWM3NWZkNDUxZjk4NmJjYTlkOTVmMmM3ZjAwZGJjNmI5OTE2YzM4MDhiZjAyOWVlMzciO30=', 1795922429),
-('QC0Hpi0gjLbqjEYkJiWCGdb8muEWvVZ3Q4BnffaF', NULL, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.148.0 Chrome/150.0.7871.250 Electron/43.8.10 Safari/537.36', 'YToyOntzOjY6Il90b2tlbiI7czo0MDoicEQxQlF0ZFJNbGdBbDR4MTV5NE1TYURlQmlKYWVOUkhpWU9ydmxpYiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319fQ==', 1795922312);
+('aHmqW1vNk4zg6IgRcT8w4rcHG5znyH2O0u1gIFcc', 13, '127.0.0.1', 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.148.0 Chrome/150.0.7871.250 Electron/43.8.10 Safari/537.36', 'YTo1OntzOjY6Il90b2tlbiI7czo0MDoiVnJCS1I0T3VzU08yOUdBakdwVGVzZE9KMElMWUwwdXlTazRqZmdsRCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czo5OiJfcHJldmlvdXMiO2E6Mjp7czozOiJ1cmwiO3M6MzE6Imh0dHA6Ly8xMjcuMC4wLjE6ODAwMC9jb21wcmFkb3IiO3M6NToicm91dGUiO3M6MTk6ImNvbXByYWRvci5kYXNoYm9hcmQiO31zOjUwOiJsb2dpbl93ZWJfNTliYTM2YWRkYzJiMmY5NDAxNTgwZjAxNGM3ZjU4ZWE0ZTMwOTg5ZCI7aToxMztzOjE3OiJwYXNzd29yZF9oYXNoX3dlYiI7czo2NDoiNDI2NmI4MmIyNDJkMjUwZjcyMWJkNWU3ZWU2NTRkMjUyZGNiYzE3MTY2YzYwMzYxZDQyNjVhZDc5ZmRmNTJkNiI7fQ==', 1796219082);
 
 -- --------------------------------------------------------
 
@@ -761,14 +759,17 @@ CREATE TABLE `usuario` (
 --
 
 INSERT INTO `usuario` (`id_usuario`, `nombre`, `apellido`, `documento`, `correo`, `telefono`, `direccion`, `ciudad`, `password_hash`, `estado`, `fecha_registro`) VALUES
-(1, 'Laura', 'Gomez', '1000000001', 'admin@agroayuda.com', '3000000001', 'Cra 7 # 10-20', 'Bogota', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
+(1, 'Admin', 'Agrayuda', '1000000001', 'admin@agroayuda.com', '3000000001', 'Cra 7 # 10-20', 'Bogota', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (2, 'Carlos', 'Rodriguez', '1000000002', 'carlos@agroayuda.com', '3000000002', 'Vereda El Rosal', 'Fusagasuga', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (3, 'Maria', 'Lopez', '1000000003', 'maria@agroayuda.com', '3000000003', 'Finca La Esperanza', 'Silvania', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (4, 'Andres', 'Perez', '1000000004', 'andres@agroayuda.com', '3000000004', 'Calle 45 # 20-15', 'Bogota', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (5, 'Sofia', 'Martinez', '1000000005', 'sofia@agroayuda.com', '3000000005', 'Av 68 # 30-40', 'Bogota', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (6, 'Jorge', 'Ramirez', '1000000006', 'jorge@agroayuda.com', '3000000006', 'Calle 13 # 50-10', 'Bogota', '$2y$12$WCK3KIjG3LqjawD89RQW5OhFJcAcCMr9yr/PrNIKMjHFp9bqIqG06', 'Activo', '2026-11-28 20:51:03'),
 (9, 'Erik', 'Sierra', '1141322302', 'erik_sierra10@hotmail.com', NULL, NULL, NULL, '$2y$12$87jJ.e8aVP23Kb63FpyTO.4sLz50MT45r8tNTD6SAB5S2mghz.o2i', 'Activo', '2026-11-29 00:13:50'),
-(10, 'Diego', 'Sierra', '1000160358', 'diegoaljandr@gmail.com', NULL, NULL, NULL, '$2y$12$hn.VldtWrU9IP0RhRAbjA.hUB9mpikPal5iGv5WBEd4uTPD8H0frW', 'Activo', '2026-11-29 00:27:17');
+(10, 'Diego', 'Sierra', '1000160358', 'diegoaljandr@gmail.com', NULL, NULL, NULL, '$2y$12$hn.VldtWrU9IP0RhRAbjA.hUB9mpikPal5iGv5WBEd4uTPD8H0frW', 'Activo', '2026-11-29 00:27:17'),
+(11, 'Erik', 'Sierra', '11413223022', 'eriksierra1110@gmail.com', NULL, NULL, NULL, '$2y$12$QT9vu8YqPA1.bhymucp8YuZn2scQ2CawpSaExGyrAXAMjSV5a9CUi', 'Activo', '2026-12-02 08:30:28'),
+(12, 'Juan', 'Sanchez', '111111111', 'comprador@gmail.com', NULL, NULL, NULL, '$2y$12$VnLNg12G7K5GPsGMLeGrqur1AIGwxcI0l0nTx.GlwZw1QniJ6zihK', 'Activo', '2026-12-02 08:42:52'),
+(13, 'Juan', 'Lopez', '12121212', 'productor@gmail.com', NULL, NULL, NULL, '$2y$12$V.TgHkuZtSg8tyuqpNVqduOTuiW5Ztm25a.A9eek76OhhzTnlFYmi', 'Activo', '2026-12-02 08:44:16');
 
 -- --------------------------------------------------------
 
@@ -795,7 +796,10 @@ INSERT INTO `usuario_rol` (`id_usuario_FK`, `id_rol_FK`, `fecha_asignacion`) VAL
 (5, 3, '2026-11-28 20:51:03'),
 (6, 4, '2026-11-28 20:51:03'),
 (9, 3, '2026-11-29 00:13:50'),
-(10, 3, '2026-11-29 00:27:18');
+(10, 3, '2026-11-29 00:27:18'),
+(11, 1, '2026-12-02 08:30:28'),
+(12, 3, '2026-12-02 08:42:52'),
+(13, 2, '2026-12-02 08:44:16');
 
 -- --------------------------------------------------------
 
@@ -1186,7 +1190,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT de la tabla `usuario`
 --
 ALTER TABLE `usuario`
-  MODIFY `id_usuario` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=11;
+  MODIFY `id_usuario` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=14;
 
 --
 -- AUTO_INCREMENT de la tabla `vehiculo`
